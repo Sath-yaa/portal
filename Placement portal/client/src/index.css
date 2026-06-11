@@ -1,0 +1,19 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-gray-50 text-gray-900;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/70 backdrop-blur-lg border border-white/20 shadow-lg rounded-xl;
+  }
+  
+  .glass-card-dark {
+    @apply bg-blue-900/70 backdrop-blur-lg border border-blue-700/30 shadow-lg rounded-xl;
+  }
+}
